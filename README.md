@@ -1,3 +1,11 @@
+Discord:
+
+https://discord.gg/vD4HdfPm3H
+Store:
+
+https://wss-development.tebex.io/
+
+
 # FiveM Loading Screen (React)
 
 A dark-themed FiveM loading screen with **video background** (local or YouTube), **music control widget**, loading progress, server stats, and nav buttons.
